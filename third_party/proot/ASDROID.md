@@ -1,12 +1,12 @@
-# PRoot 5.5.0 (build "lowmem") dentro do ASDroid
+# PRoot Plasma 5.5.0 (build "lowmem") dentro do PlasmaDroid
 
 Fonte do PRoot (proot-me/proot, commit 25dc6a3, versão 5.5.0) com `src/GNUmakefile` ajustado para pouca RAM
 (sem debug info, `--param=ggc-*` no gcc, `--no-keep-memory` no ld) e o wrapper `build-lowmem.sh`
 (limita jobs e memória virtual por processo). Licença GPL-2.0-or-later (ver COPYING): o código-fonte fica neste repositório.
 
-Compilar e instalar no app: `scripts/build-proot.sh` (roda no Termux). Detalhes em docs/PROOT.md.
+Compilar e instalar no app: `scripts/build-proot.sh`. Detalhes em docs/PROOT.md.
 
-## Patches ASDroid (tracee/event.c)
+## Patches Plasma(tracee/event.c)
 - `SIGSYS` do seccomp do Android (filtro por app com SECCOMP_RET_TRAP, `si_code=SYS_SECCOMP`, `si_errno=0`) é interceptado: a syscall bloqueada
   devolve `-ENOSYS` e o guest continua (glibc/musl caem para a syscall antiga). Sem isso o guest morria calado e o PRoot saía com 255.
 - Se o vpid 1 morre por sinal, o PRoot sai com `128+sinal` (antes: 255) e avisa em stderr para SIGSYS/SEGV/ILL/BUS/ABRT, mesmo sem `-v`.
