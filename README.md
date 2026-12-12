@@ -26,7 +26,8 @@ Linux support comes from PRoot, which gives the guest a Debian root filesystem w
 | API    | Status | Notes                                                                 |
 |--------|--------|-----------------------------------------------------------------------|
 | OpenGL | ✅ Yes                    | Host compositing uses EGL and GLES. The PlasmaGL layer adds GL support for guest apps. |
-| Vulkan | ⚠️ Work, But Functionally | Guest apps reach the GPU through PlasmaVK, with Wayland WSI support. |
+| Vulkan | ⚠️ Incomplete, But Functionally | Guest apps reach the GPU through PlasmaVK, with Wayland WSI support. |
+| GLX/GL 1.x | ⚠️ Incomplete, But Functionally | Legacy OpenGL Apps/Games Linux |
 
 ## Getting started
 
