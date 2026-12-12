@@ -25,8 +25,8 @@ Linux support comes from PRoot, which gives the guest a Debian root filesystem w
 
 | API    | Status | Notes                                                                 |
 |--------|--------|-----------------------------------------------------------------------|
-| OpenGL | ✅ Yes  | Host compositing uses EGL and GLES. The Incandescent layer adds GL support for guest apps. |
-| Vulkan | ✅ Yes  | Guest apps reach the GPU through PlasmaVK, with Wayland WSI support. |
+| OpenGL | ✅ Yes                    | Host compositing uses EGL and GLES. The PlasmaGL layer adds GL support for guest apps. |
+| Vulkan | ⚠️ Work, But Functionally | Guest apps reach the GPU through PlasmaVK, with Wayland WSI support. |
 
 ## Getting started
 
@@ -53,7 +53,7 @@ This is a work in progress. The latest changes have not been compiled or tested 
 ## Credits
 
 - **PlasmaVK** (`proot/` module): based on the **Proot** project.
-- **Incandescent** (`incandescent/`): based on the **Mobile Glues** project.
+- **PlasmaGL** (`incandescent/`): based on the **Mobile Glues** project.
 
 ## License
 
