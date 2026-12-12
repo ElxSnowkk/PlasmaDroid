@@ -68,10 +68,10 @@ License
 
 SPDX-License-Identifier: `GPL-2.0-or-later <COPYING>`_
 
-ASDroid Android launch diagnostics patch
+PlasmaDroid Android launch diagnostics patch
 ========================================
 
-The ASDroid fork patches ``src/tracee/event.c`` so the forked tracee never
+The PlasmaDroid fork patches ``src/tracee/event.c`` so the forked tracee never
 returns into PRoot's main control flow after ``PTRACE_TRACEME``, ``SIGSTOP``
 or ``execvp`` fails. Those paths now emit the system error and exit with a
 specific child status (126/127), instead of potentially surfacing as an opaque
